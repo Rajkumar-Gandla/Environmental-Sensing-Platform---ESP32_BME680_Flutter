@@ -6,10 +6,10 @@ import 'package:flutter_blue_plus/flutter_blue_plus.dart';
 import '../models/sensor_data.dart';
 
 class BleService {
-  static final Guid serviceUuid = Guid("12345678-1234-1234-1234-123456789abc");
+  static final Guid serviceUuid = Guid("");
 
   static final Guid characteristicUuid = Guid(
-    "abcdefab-1234-5678-1234-abcdefabcdef",
+    "",
   );
 
   BluetoothDevice? connectedDevice;
